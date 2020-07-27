@@ -24,7 +24,7 @@
 ```
    git merge --no-ff dev    # 合并分支，而不会将dev的commit 合并进当前分支，(推荐)
 
-   git merge --squash dev    # 合并分支，在dev分支产生一个新的节点来总结dev的所有历史commit，然后再合并如当前分支
+   git merge --squash dev    # 合并分支，在dev分支产生一个新的节点来总结dev的所有历史commit，然后再合并如当前分支,执行完之后需要再手动commit
 
    git merge --abort          # 返回合并前的状态，重置index到HEAD之前的节点
 ```
