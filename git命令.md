@@ -1,5 +1,5 @@
 
-### git rebase 合并commit
+## git rebase 合并commit
 
 **不要对已经提交到远程仓库的commit执行此命令**
 
@@ -7,11 +7,27 @@
 ```
       git rebase -i  [startpoint]  [endpoint] 
 ```
-  `[endpoint]`可以省略，即为当前commit 
+  `[endpoint]`可以省略，即为当前commit id 
 
 2. 终止rebase操作
 
 ```
     git rebase --abort
 ```
-### git submodule
+
+## git merge 分支合并
+
+
+
+1. 常用命令
+
+```
+   git merge --no-ff dev    # 合并分支，而不会将dev的commit 合并进当前分支 **一般用这个**
+
+   git merge --squash dev    # 合并分支，在dev分支产生一个新的节点来总结dev的所有历史commit，然后再合并如当前分支
+
+   git merge --abort          # 返回合并前的状态，重置index到HEAD之前的节点
+```
+
+
+## git submodule
