@@ -1,3 +1,9 @@
+## 不常用命令
+
+```
+   git remote prune origin  #清除无效的远程追踪分支
+```
+
 
 ## git rebase 合并commit
 
