@@ -3,7 +3,10 @@
 ```
    git remote prune origin  # 清除无效的远程追踪分支
 ```
+## git commit 
 
+1. git commit --amend 
+    追加提交，替换前一次提交
 
 ## git rebase 合并commit
 
