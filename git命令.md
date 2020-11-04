@@ -37,7 +37,7 @@
 
    git merge --abort          # 返回合并前的状态，重置index到HEAD之前的节点
 
-   git pull --rebase        # 合并远程提交
+   git pull --rebase        # 合并远程提交，修正提交路线为一条直线
 ```
 
 
